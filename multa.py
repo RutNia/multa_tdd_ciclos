@@ -1,2 +1,2 @@
 def calcular_multa(dias_retraso):
-    return 0
+    return dias_retraso * 0.25
