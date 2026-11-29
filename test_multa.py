@@ -8,3 +8,6 @@ def test_cinco_dias_cobra_025_por_dia():
 
 def test_seis_dias_cobra_050_desde_el_sexto():
     assert calcular_multa(6) == 1.75
+
+def test_diez_dias_combina_ambas_tarifas():
+    assert calcular_multa(10) == 3.75
